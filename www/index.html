@@ -7,6 +7,7 @@
   <title>Finanças a Dois</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/cadastro.css">
+  <link rel="stylesheet" href="css/receitas.css">
 </head>
 <body>
 
@@ -55,7 +56,7 @@
       <div class="avatar">💚</div>
     </header>
 
-    <main>
+    <main id="telaInicio">
       <section class="saldo-card">
         <div class="saldo-topo">
           <span>Saldo disponível do casal</span>
@@ -64,7 +65,7 @@
         <h2 id="saldoTotal">R$ 0,00</h2>
         <div class="saldo-detalhes">
           <div>
-            <small>Receitas do mês</small>
+            <small>Receitas recebidas no mês</small>
             <strong id="receitasTotal">R$ 0,00</strong>
           </div>
           <div>
@@ -144,6 +145,82 @@
       </section>
     </main>
 
+    <main id="telaReceitas" class="tela-modulo" hidden>
+      <div class="modulo-cabecalho">
+        <span class="subtitulo">CONTROLE DE ENTRADAS</span>
+        <h2>Minhas receitas <span>↗</span></h2>
+        <p>Todo dinheiro que entra na nossa vida.</p>
+      </div>
+
+      <section class="resumo-receitas">
+        <small>TOTAL RECEBIDO NESTE MÊS</small>
+        <h2 id="totalRecebidoMes">R$ 0,00</h2>
+        <div class="resumo-previsto">
+          <span>Previsto para receber</span>
+          <strong id="totalPrevistoMes">R$ 0,00</strong>
+        </div>
+      </section>
+
+      <section class="formulario-receita">
+        <div class="titulo-secao">
+          <h2>Nova receita</h2>
+          <span>ADICIONAR ENTRADA</span>
+        </div>
+
+        <form id="formReceita">
+          <label for="receitaPessoa">Quem recebeu?</label>
+          <select id="receitaPessoa" required></select>
+
+          <label for="receitaDescricao">Descrição</label>
+          <input id="receitaDescricao" type="text" maxlength="70"
+            placeholder="Ex.: Salário, serviço, comissão..." required>
+
+          <label for="receitaCategoria">Categoria</label>
+          <select id="receitaCategoria" required>
+            <option value="Salário">Salário</option>
+            <option value="Serviço">Serviço / Autônomo</option>
+            <option value="Comissão">Comissão</option>
+            <option value="Benefício">Benefício em dinheiro</option>
+            <option value="Renda extra">Renda extra</option>
+            <option value="Investimento">Rendimento / Investimento</option>
+            <option value="Pensão">Pensão / Aposentadoria</option>
+            <option value="Outros">Outros</option>
+          </select>
+
+          <label for="receitaValor">Valor (R$)</label>
+          <input id="receitaValor" type="number" min="0.01"
+            step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <label for="receitaData">Data do recebimento ou previsão</label>
+          <input id="receitaData" type="date" required>
+
+          <label for="receitaStatus">Situação</label>
+          <select id="receitaStatus" required>
+            <option value="recebido">Já recebi</option>
+            <option value="previsto">Ainda vou receber</option>
+          </select>
+
+          <button type="submit" class="botao-salvar-receita">
+            + Salvar receita
+          </button>
+        </form>
+      </section>
+
+      <section class="historico-receitas">
+        <div class="titulo-secao">
+          <h2>Histórico</h2>
+          <span>SUAS ENTRADAS</span>
+        </div>
+
+        <label for="filtroReceitaPessoa" class="label-filtro">Filtrar por pessoa</label>
+        <select id="filtroReceitaPessoa" class="filtro-receitas">
+          <option value="todas">As duas pessoas</option>
+        </select>
+
+        <div id="listaReceitas" class="lista-receitas"></div>
+      </section>
+    </main>
+
     <nav class="menu-inferior">
       <button class="menu-item ativo" data-tela="inicio">
         <span>⌂</span><small>Início</small>
@@ -166,6 +243,7 @@
   <script src="js/dados.js"></script>
   <script src="js/navegacao.js"></script>
   <script src="js/dashboard.js"></script>
+  <script src="js/receitas.js"></script>
   <script src="js/app.js"></script>
 
 </body>

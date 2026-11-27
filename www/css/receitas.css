@@ -1,0 +1,209 @@
+.tela-modulo {
+  padding: 0 16px 110px;
+}
+
+.modulo-cabecalho {
+  margin: 8px 0 22px;
+}
+
+.modulo-cabecalho h2 {
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.modulo-cabecalho h2 span {
+  color: var(--verde);
+}
+
+.modulo-cabecalho p {
+  font-size: 12px;
+  color: var(--cinza);
+}
+
+.resumo-receitas {
+  background: linear-gradient(135deg, #173B26, #10251A 70%, #101813);
+  border: 1px solid #28563A;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 27px;
+}
+
+.resumo-receitas > small {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #C4D8CA;
+}
+
+.resumo-receitas h2 {
+  font-size: 29px;
+  margin: 12px 0 20px;
+}
+
+.resumo-previsto {
+  border-top: 1px solid #ffffff25;
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #C4D8CA;
+}
+
+.resumo-previsto strong {
+  color: var(--verde-claro);
+}
+
+.formulario-receita {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 19px;
+  padding: 19px;
+}
+
+.formulario-receita .titulo-secao {
+  margin-bottom: 20px;
+}
+
+.formulario-receita form label,
+.label-filtro {
+  display: block;
+  color: #DDE8E0;
+  font-size: 12px;
+  margin: 15px 0 8px;
+}
+
+.formulario-receita input,
+.formulario-receita select,
+.filtro-receitas {
+  width: 100%;
+  height: 47px;
+  padding: 0 12px;
+  color: var(--texto);
+  background: #0B120E;
+  border: 1px solid var(--borda);
+  border-radius: 11px;
+  outline: none;
+  font-size: 13px;
+}
+
+.formulario-receita input:focus,
+.formulario-receita select:focus,
+.filtro-receitas:focus {
+  border-color: var(--verde);
+}
+
+.formulario-receita input::placeholder {
+  color: #718078;
+}
+
+.formulario-receita select,
+.filtro-receitas {
+  color-scheme: dark;
+}
+
+.botao-salvar-receita {
+  width: 100%;
+  height: 50px;
+  margin-top: 22px;
+  background: var(--verde);
+  border: 0;
+  border-radius: 12px;
+  color: #06150B;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.historico-receitas {
+  margin-top: 30px;
+}
+
+.historico-receitas .titulo-secao {
+  margin-bottom: 12px;
+}
+
+.filtro-receitas {
+  margin-bottom: 15px;
+}
+
+.lista-receitas {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.receita-item {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.receita-linha {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.receita-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.receita-info strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.receita-info small {
+  color: var(--cinza);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.receita-valor {
+  color: var(--verde-claro);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.receita-rodape {
+  border-top: 1px solid var(--borda);
+  padding-top: 11px;
+  margin-top: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.receita-status {
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.receita-status.recebido {
+  color: var(--verde);
+}
+
+.receita-status.previsto {
+  color: #E9BD65;
+}
+
+.botao-excluir-receita {
+  background: transparent;
+  border: 1px solid var(--borda);
+  color: var(--cinza);
+  border-radius: 8px;
+  padding: 7px 11px;
+  font-size: 10px;
+}
+
+.lista-vazia {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 15px;
+  padding: 22px 12px;
+}

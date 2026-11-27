@@ -7,25 +7,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const nome2 = document.getElementById('nome2');
   const usuarioAtual = document.getElementById('usuarioAtual');
 
-  function atualizarOpcoes() {
-    const primeira = nome1.value.trim() || 'Primeira pessoa';
-    const segunda = nome2.value.trim() || 'Segunda pessoa';
+  iniciarNavegacao();
+  iniciarReceitas();
 
-    usuarioAtual.options[0].textContent = primeira;
-    usuarioAtual.options[1].textContent = segunda;
+  function atualizarOpcoes() {
+    usuarioAtual.options[0].textContent =
+      nome1.value.trim() || 'Primeira pessoa';
+
+    usuarioAtual.options[1].textContent =
+      nome2.value.trim() || 'Segunda pessoa';
   }
 
   function mostrarPainel() {
     telaCadastro.hidden = true;
     appPrincipal.hidden = false;
-
-    if (typeof iniciarNavegacao === 'function') {
-      iniciarNavegacao();
-    }
-
-    if (typeof atualizarDashboard === 'function') {
-      atualizarDashboard();
-    }
+    atualizarDashboard();
   }
 
   function mostrarCadastro() {
@@ -40,13 +36,14 @@ document.addEventListener('DOMContentLoaded', () => {
       ? ''
       : dadosApp.pessoas[1].nome;
 
+    usuarioAtual.value = String(dadosApp.usuarioAtual || 0);
     atualizarOpcoes();
   }
 
   nome1.addEventListener('input', atualizarOpcoes);
   nome2.addEventListener('input', atualizarOpcoes);
 
-  formCadastro.addEventListener('submit', (evento) => {
+  formCadastro.addEventListener('submit', evento => {
     evento.preventDefault();
 
     const primeiroNome = nome1.value.trim();

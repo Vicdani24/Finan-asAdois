@@ -1,0 +1,140 @@
+[hidden] {
+  display: none !important;
+}
+
+.tela-cadastro {
+  min-height: 100vh;
+  padding: 35px 20px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, #17472b 0%, transparent 48%),
+    var(--fundo);
+}
+
+.cadastro-logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo-icone {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  border-radius: 20px;
+  background: #173B26;
+  border: 1px solid #28563A;
+  font-size: 30px;
+}
+
+.cadastro-logo > span,
+.cadastro-titulo > span {
+  color: var(--verde);
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 1.7px;
+}
+
+.cadastro-logo h1 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.cadastro-logo h1 strong {
+  color: var(--verde);
+}
+
+.cadastro-logo p {
+  color: var(--cinza);
+  font-size: 12px;
+}
+
+.cadastro-card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 22px;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.cadastro-titulo {
+  margin-bottom: 25px;
+}
+
+.cadastro-titulo h2 {
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.cadastro-titulo p {
+  color: var(--cinza);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.cadastro-card label {
+  display: block;
+  color: #DDE8E0;
+  font-size: 12px;
+  margin: 18px 0 8px;
+}
+
+.cadastro-card input,
+.cadastro-card select {
+  width: 100%;
+  height: 49px;
+  padding: 0 14px;
+  color: var(--texto);
+  background: #0B120E;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  outline: none;
+  font-size: 13px;
+}
+
+.cadastro-card input:focus,
+.cadastro-card select:focus {
+  border-color: var(--verde);
+}
+
+.cadastro-card input::placeholder {
+  color: #718078;
+}
+
+.cadastro-card select {
+  color-scheme: dark;
+}
+
+.botao-comecar {
+  width: 100%;
+  height: 52px;
+  margin-top: 27px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--verde);
+  border: 0;
+  border-radius: 13px;
+  color: #06150B;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.botao-comecar span {
+  font-size: 21px;
+}
+
+.cadastro-aviso {
+  display: block;
+  color: var(--cinza);
+  text-align: center;
+  font-size: 10px;
+  margin-top: 17px;
+}

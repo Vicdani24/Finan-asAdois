@@ -1,0 +1,193 @@
+/* MÓDULO DE DESPESAS */
+
+.resumo-despesas {
+  background: linear-gradient(135deg, #14251c, #0b110e);
+  border: 1px solid #244532;
+  border-radius: 18px;
+  padding: 22px;
+  margin: 18px 0 25px;
+}
+
+.resumo-despesa-bloco small {
+  color: #a8b8ad;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.resumo-despesa-bloco h2 {
+  color: #4ade80;
+  font-size: 28px;
+  margin: 9px 0 18px;
+}
+
+.resumo-despesa-pendente {
+  border-top: 1px solid #294334;
+  padding-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #cbd5ce;
+  font-size: 13px;
+}
+
+.resumo-despesa-pendente strong {
+  color: #fbbf24;
+  font-size: 16px;
+}
+
+.formulario-despesa,
+.historico-despesas {
+  margin: 25px 0;
+}
+
+.formulario-despesa form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.formulario-despesa label,
+.historico-despesas .label-filtro {
+  color: #b8c5bc;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.formulario-despesa input,
+.formulario-despesa select,
+.filtro-despesas {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid #293c30;
+  border-radius: 10px;
+  background: #111a14;
+  color: #f1f5f2;
+  font-size: 14px;
+  outline: none;
+}
+
+.formulario-despesa input:focus,
+.formulario-despesa select:focus,
+.filtro-despesas:focus {
+  border-color: #39c96b;
+}
+
+.botao-salvar-despesa {
+  min-height: 49px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 11px;
+  background: #22c55e;
+  color: #06140a;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lista-despesas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.despesa-item {
+  background: #111914;
+  border: 1px solid #26382d;
+  border-radius: 14px;
+  padding: 15px;
+}
+
+.despesa-linha {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.despesa-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.despesa-info strong {
+  color: #f1f5f2;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.despesa-info small {
+  color: #9aaa9f;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.despesa-valor {
+  color: #fb7185;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.despesa-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #26382d;
+}
+
+.despesa-status {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 6px 9px;
+  border-radius: 20px;
+}
+
+.despesa-status.pago {
+  background: #123923;
+  color: #4ade80;
+}
+
+.despesa-status.pendente {
+  background: #3a2b12;
+  color: #fbbf24;
+}
+
+.despesa-acoes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.botao-status-despesa,
+.botao-excluir-despesa {
+  border: 1px solid #34513e;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #18251c;
+  color: #a7f3c0;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botao-excluir-despesa {
+  border-color: #563038;
+  background: #28171a;
+  color: #fb7185;
+}
+
+.lista-despesas .lista-vazia {
+  margin-top: 10px;
+}

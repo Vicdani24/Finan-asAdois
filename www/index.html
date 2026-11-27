@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/cadastro.css">
   <link rel="stylesheet" href="css/receitas.css">
+  <link rel="stylesheet" href="css/despesas.css">
 </head>
 <body>
 
@@ -69,7 +70,7 @@
             <strong id="receitasTotal">R$ 0,00</strong>
           </div>
           <div>
-            <small>Despesas do mês</small>
+            <small>Despesas pagas no mês</small>
             <strong id="despesasTotal">R$ 0,00</strong>
           </div>
         </div>
@@ -80,7 +81,6 @@
           <h2>Nosso espaço</h2>
           <span>FINANÇAS COMPARTILHADAS</span>
         </div>
-
         <div class="pessoas">
           <div class="pessoa-card" id="pessoa1">
             <div class="icone-pessoa">👤</div>
@@ -89,7 +89,6 @@
             <p>Controle individual</p>
             <span class="seta">↗</span>
           </div>
-
           <div class="pessoa-card" id="pessoa2">
             <div class="icone-pessoa">👤</div>
             <small>PESSOA 02</small>
@@ -105,7 +104,6 @@
           <h2>Planejamento</h2>
           <span>NOSSOS OBJETIVOS</span>
         </div>
-
         <div class="atalhos">
           <button class="atalho" data-tela="casa">
             <span>🏠</span>
@@ -166,14 +164,12 @@
           <h2>Nova receita</h2>
           <span>ADICIONAR ENTRADA</span>
         </div>
-
         <form id="formReceita">
           <label for="receitaPessoa">Quem recebeu?</label>
           <select id="receitaPessoa" required></select>
 
           <label for="receitaDescricao">Descrição</label>
-          <input id="receitaDescricao" type="text" maxlength="70"
-            placeholder="Ex.: Salário, serviço, comissão..." required>
+          <input id="receitaDescricao" type="text" maxlength="70" placeholder="Ex.: Salário, serviço, comissão..." required>
 
           <label for="receitaCategoria">Categoria</label>
           <select id="receitaCategoria" required>
@@ -188,8 +184,7 @@
           </select>
 
           <label for="receitaValor">Valor (R$)</label>
-          <input id="receitaValor" type="number" min="0.01"
-            step="0.01" inputmode="decimal" placeholder="0,00" required>
+          <input id="receitaValor" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0,00" required>
 
           <label for="receitaData">Data do recebimento ou previsão</label>
           <input id="receitaData" type="date" required>
@@ -200,9 +195,7 @@
             <option value="previsto">Ainda vou receber</option>
           </select>
 
-          <button type="submit" class="botao-salvar-receita">
-            + Salvar receita
-          </button>
+          <button type="submit" class="botao-salvar-receita">+ Salvar receita</button>
         </form>
       </section>
 
@@ -211,13 +204,87 @@
           <h2>Histórico</h2>
           <span>SUAS ENTRADAS</span>
         </div>
-
         <label for="filtroReceitaPessoa" class="label-filtro">Filtrar por pessoa</label>
         <select id="filtroReceitaPessoa" class="filtro-receitas">
           <option value="todas">As duas pessoas</option>
         </select>
-
         <div id="listaReceitas" class="lista-receitas"></div>
+      </section>
+    </main>
+
+    <main id="telaDespesas" class="tela-modulo" hidden>
+      <div class="modulo-cabecalho">
+        <span class="subtitulo">CONTROLE DE SAÍDAS</span>
+        <h2>Minhas despesas <span>↘</span></h2>
+        <p>Organize os gastos de cada pessoa.</p>
+      </div>
+
+      <section class="resumo-despesas">
+        <div class="resumo-despesa-bloco">
+          <small>TOTAL PAGO NESTE MÊS</small>
+          <h2 id="totalPagoMes">R$ 0,00</h2>
+        </div>
+        <div class="resumo-despesa-pendente">
+          <span>Contas pendentes</span>
+          <strong id="totalPendenteMes">R$ 0,00</strong>
+        </div>
+      </section>
+
+      <section class="formulario-despesa">
+        <div class="titulo-secao">
+          <h2>Nova despesa</h2>
+          <span>ADICIONAR GASTO</span>
+        </div>
+
+        <form id="formDespesa">
+          <label for="despesaPessoa">Quem realizou a despesa?</label>
+          <select id="despesaPessoa" required></select>
+
+          <label for="despesaDescricao">Descrição</label>
+          <input id="despesaDescricao" type="text" maxlength="70" placeholder="Ex.: Mercado, combustível, conta..." required>
+
+          <label for="despesaCategoria">Categoria</label>
+          <select id="despesaCategoria" required>
+            <option value="Alimentação">Alimentação / Mercado</option>
+            <option value="Moradia">Moradia</option>
+            <option value="Água e luz">Água e luz</option>
+            <option value="Transporte">Transporte</option>
+            <option value="Combustível">Combustível</option>
+            <option value="Saúde">Saúde</option>
+            <option value="Educação">Educação</option>
+            <option value="Lazer">Lazer</option>
+            <option value="Compras">Compras pessoais</option>
+            <option value="Filhos">Filhos</option>
+            <option value="Assinaturas">Assinaturas</option>
+            <option value="Outros">Outros</option>
+          </select>
+
+          <label for="despesaValor">Valor (R$)</label>
+          <input id="despesaValor" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <label for="despesaData">Data do pagamento ou vencimento</label>
+          <input id="despesaData" type="date" required>
+
+          <label for="despesaStatus">Situação</label>
+          <select id="despesaStatus" required>
+            <option value="pendente">Ainda vou pagar</option>
+            <option value="pago">Já paguei</option>
+          </select>
+
+          <button type="submit" class="botao-salvar-despesa">+ Salvar despesa</button>
+        </form>
+      </section>
+
+      <section class="historico-despesas">
+        <div class="titulo-secao">
+          <h2>Histórico</h2>
+          <span>SEUS GASTOS</span>
+        </div>
+        <label for="filtroDespesaPessoa" class="label-filtro">Filtrar por pessoa</label>
+        <select id="filtroDespesaPessoa" class="filtro-despesas">
+          <option value="todas">As duas pessoas</option>
+        </select>
+        <div id="listaDespesas" class="lista-despesas"></div>
       </section>
     </main>
 
@@ -244,6 +311,7 @@
   <script src="js/navegacao.js"></script>
   <script src="js/dashboard.js"></script>
   <script src="js/receitas.js"></script>
+  <script src="js/despesas.js"></script>
   <script src="js/app.js"></script>
 
 </body>

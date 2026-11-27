@@ -1,14 +1,19 @@
 function atualizarDashboard() {
   const agora = new Date();
-  const anoMes = `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}`;
+
+  const anoMes =
+    `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}`;
 
   const receitasMes = dadosApp.receitas.filter(item =>
-    item.data && item.data.slice(0, 7) === anoMes &&
+    item.data &&
+    item.data.slice(0, 7) === anoMes &&
     item.status === 'recebido'
   );
 
   const despesasMes = dadosApp.despesas.filter(item =>
-    !item.data || item.data.slice(0, 7) === anoMes
+    item.data &&
+    item.data.slice(0, 7) === anoMes &&
+    item.status === 'pago'
   );
 
   const receitas = receitasMes.reduce(
@@ -24,9 +29,14 @@ function atualizarDashboard() {
     currency: 'BRL'
   });
 
-  document.getElementById('saldoTotal').textContent = moeda(receitas - despesas);
-  document.getElementById('receitasTotal').textContent = moeda(receitas);
-  document.getElementById('despesasTotal').textContent = moeda(despesas);
+  document.getElementById('saldoTotal').textContent =
+    moeda(receitas - despesas);
+
+  document.getElementById('receitasTotal').textContent =
+    moeda(receitas);
+
+  document.getElementById('despesasTotal').textContent =
+    moeda(despesas);
 
   document.getElementById('nomePessoa1').textContent =
     dadosApp.pessoas[0]?.nome || 'Pessoa 1';

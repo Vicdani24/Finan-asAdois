@@ -2,13 +2,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const telaCadastro = document.getElementById('telaCadastro');
   const appPrincipal = document.getElementById('appPrincipal');
   const formCadastro = document.getElementById('formCadastro');
-
   const nome1 = document.getElementById('nome1');
   const nome2 = document.getElementById('nome2');
   const usuarioAtual = document.getElementById('usuarioAtual');
 
   iniciarNavegacao();
   iniciarReceitas();
+  iniciarDespesas();
 
   function atualizarOpcoes() {
     usuarioAtual.options[0].textContent =

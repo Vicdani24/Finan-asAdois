@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/despesas.css">
   <link rel="stylesheet" href="css/casa.css">
   <link rel="stylesheet" href="css/cofres.css">
+  <link rel="stylesheet" href="css/projetos.css">
 </head>
 <body>
 
@@ -589,6 +590,96 @@
 
     </main>
 
+
+    <!-- PROJETOS DO CASAL -->
+    <main id="telaProjetos" class="tela-modulo" hidden>
+
+      <div class="modulo-cabecalho">
+        <span class="subtitulo">NOSSOS SONHOS E OBJETIVOS</span>
+        <h2>Nossos <span>Projetos.</span></h2>
+        <p>Planejando hoje as conquistas de amanhã.</p>
+      </div>
+
+      <section class="resumo-projetos">
+        <small>VALOR TOTAL DAS METAS</small>
+        <h2 id="totalMetasProjetos">R$ 0,00</h2>
+        <div class="resumo-projetos-detalhes">
+          <div>
+            <small>Já conquistado</small>
+            <strong id="totalGuardadoProjetos">R$ 0,00</strong>
+          </div>
+          <div>
+            <small>Falta guardar</small>
+            <strong id="totalFaltaProjetos">R$ 0,00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario-projeto">
+        <div class="titulo-secao">
+          <h2>Novo projeto</h2>
+          <span>NOVO SONHO</span>
+        </div>
+
+        <form id="formProjeto">
+          <label for="projetoNome">Nome do projeto</label>
+          <input id="projetoNome" type="text" maxlength="60"
+            placeholder="Ex.: Viagem, carro, casa..." required>
+
+          <label for="projetoTipo">Quem participa?</label>
+          <select id="projetoTipo" required>
+            <option value="conjunto">Projeto do casal</option>
+            <option value="individual">Projeto individual</option>
+          </select>
+
+          <div id="campoDonoProjeto" hidden>
+            <label for="projetoDono">Responsável pelo projeto</label>
+            <select id="projetoDono"></select>
+          </div>
+
+          <label for="projetoDescricao">Descrição</label>
+          <input id="projetoDescricao" type="text" maxlength="150"
+            placeholder="Conte um pouco sobre esse objetivo">
+
+          <label for="projetoMeta">Valor necessário (R$)</label>
+          <input id="projetoMeta" type="number" min="0.01"
+            step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <label for="projetoPrazo">Prazo desejado</label>
+          <input id="projetoPrazo" type="date">
+
+          <label for="projetoCofre">Vincular a um cofre (opcional)</label>
+          <select id="projetoCofre">
+            <option value="">Sem cofre vinculado</option>
+          </select>
+
+          <small class="ajuda-projeto">
+            O progresso será calculado pelo saldo real do cofre vinculado.
+          </small>
+
+          <button type="submit" class="botao-salvar-projeto">
+            + Criar projeto
+          </button>
+        </form>
+      </section>
+
+      <section class="lista-projetos-secao">
+        <div class="titulo-secao">
+          <h2>Nossos projetos</h2>
+          <span>ACOMPANHAMENTO</span>
+        </div>
+
+        <select id="filtroProjetos" class="filtro-projetos">
+          <option value="todos">Todos os projetos</option>
+          <option value="conjunto">Projetos do casal</option>
+          <option value="individual">Projetos individuais</option>
+        </select>
+
+        <div id="listaProjetos" class="lista-projetos"></div>
+      </section>
+
+    </main>
+
     <nav class="menu-inferior">
 
       <button class="menu-item ativo" data-tela="inicio">
@@ -631,6 +722,7 @@
   <script src="js/despesas.js"></script>
   <script src="js/casa.js"></script>
   <script src="js/cofres.js"></script>
+  <script src="js/projetos.js"></script>
   <script src="js/app.js"></script>
 
 </body>

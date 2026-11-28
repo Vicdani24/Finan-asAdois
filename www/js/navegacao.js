@@ -4,7 +4,8 @@ function navegar(tela) {
     receitas: document.getElementById('telaReceitas'),
     despesas: document.getElementById('telaDespesas'),
     casa: document.getElementById('telaCasa'),
-    cofres: document.getElementById('telaCofres')
+    cofres: document.getElementById('telaCofres'),
+    projetos: document.getElementById('telaProjetos')
   };
 
   if (telas[tela]) {
@@ -22,6 +23,7 @@ function navegar(tela) {
     if (tela === 'despesas') prepararTelaDespesas();
     if (tela === 'casa') prepararTelaCasa();
     if (tela === 'cofres') prepararTelaCofres();
+    if (tela === 'projetos') prepararTelaProjetos();
 
     window.scrollTo(0, 0);
     return;

@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   iniciarDespesas();
   iniciarCasa();
   iniciarCofres();
+  iniciarProjetos();
 
   function atualizarOpcoes() {
     usuarioAtual.options[0].textContent =

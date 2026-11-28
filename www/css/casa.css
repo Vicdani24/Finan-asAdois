@@ -1,0 +1,308 @@
+/* FINANÇAS DA CASA */
+
+.resumo-casa {
+  background: linear-gradient(135deg, #14251c, #0b110e);
+  border: 1px solid #244532;
+  border-radius: 18px;
+  padding: 21px;
+  margin: 18px 0 22px;
+}
+
+.resumo-casa-principal small {
+  color: #a8b8ad;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.resumo-casa-principal h2 {
+  color: #4ade80;
+  font-size: 29px;
+  margin: 9px 0 18px;
+}
+
+.resumo-casa-detalhes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  border-top: 1px solid #294334;
+  padding-top: 16px;
+}
+
+.resumo-casa-detalhes div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.resumo-casa-detalhes small {
+  color: #a8b8ad;
+  font-size: 11px;
+}
+
+.resumo-casa-detalhes strong {
+  color: #4ade80;
+  font-size: 16px;
+}
+
+.resumo-casa-detalhes div:last-child strong {
+  color: #fbbf24;
+}
+
+.divisao-casa {
+  background: #111914;
+  border: 1px solid #26382d;
+  border-radius: 15px;
+  padding: 17px;
+  margin: 20px 0;
+}
+
+.divisao-casa-pessoas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.divisao-casa-pessoas div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #17231a;
+  border: 1px solid #294334;
+  border-radius: 11px;
+  padding: 13px 10px;
+  min-width: 0;
+}
+
+.divisao-casa-pessoas small {
+  color: #a8b8ad;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.divisao-casa-pessoas strong {
+  color: #4ade80;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.divisao-casa p {
+  color: #8fa195;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 13px;
+}
+
+.formulario-casa,
+.historico-casa {
+  margin: 25px 0;
+}
+
+.formulario-casa form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.formulario-casa label,
+.historico-casa .label-filtro {
+  color: #b8c5bc;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.formulario-casa input,
+.formulario-casa select,
+.filtro-casa {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid #293c30;
+  border-radius: 10px;
+  background: #111a14;
+  color: #f1f5f2;
+  font-size: 14px;
+  outline: none;
+}
+
+.formulario-casa input:focus,
+.formulario-casa select:focus,
+.filtro-casa:focus {
+  border-color: #39c96b;
+}
+
+.titulo-divisao-casa {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 17px;
+  padding: 13px;
+  border-left: 3px solid #22c55e;
+  border-radius: 7px;
+  background: #14251c;
+}
+
+.titulo-divisao-casa strong {
+  color: #4ade80;
+  font-size: 14px;
+}
+
+.titulo-divisao-casa small {
+  color: #a8b8ad;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.botao-dividir-casa {
+  min-height: 42px;
+  border: 1px solid #34513e;
+  border-radius: 10px;
+  background: #18251c;
+  color: #a7f3c0;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+.botao-salvar-casa {
+  min-height: 49px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 11px;
+  background: #22c55e;
+  color: #06140a;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lista-contas-casa {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.conta-casa-item {
+  background: #111914;
+  border: 1px solid #26382d;
+  border-radius: 14px;
+  padding: 15px;
+}
+
+.conta-casa-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.conta-casa-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.conta-casa-info strong {
+  color: #f1f5f2;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.conta-casa-info small {
+  color: #9aaa9f;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.conta-casa-valor {
+  color: #fb7185;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.conta-casa-divisao {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 13px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #17231a;
+}
+
+.conta-casa-divisao span {
+  color: #a7f3c0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.conta-casa-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid #26382d;
+}
+
+.conta-casa-status {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 6px 9px;
+  border-radius: 20px;
+}
+
+.conta-casa-status.pago {
+  background: #123923;
+  color: #4ade80;
+}
+
+.conta-casa-status.pendente {
+  background: #3a2b12;
+  color: #fbbf24;
+}
+
+.conta-casa-rodape > small {
+  color: #9aaa9f;
+  font-size: 10px;
+}
+
+.conta-casa-acoes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+
+.botao-status-casa,
+.botao-excluir-casa {
+  flex: 1;
+  min-height: 36px;
+  border: 1px solid #34513e;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #18251c;
+  color: #a7f3c0;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botao-excluir-casa {
+  border-color: #563038;
+  background: #28171a;
+  color: #fb7185;
+}
+
+.lista-contas-casa .lista-vazia {
+  margin-top: 10px;
+}

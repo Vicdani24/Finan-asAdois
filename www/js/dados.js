@@ -3,12 +3,15 @@ const Dados = {
     return {
       configuracaoConcluida: false,
       usuarioAtual: 0,
+
       pessoas: [
         { nome: 'Pessoa 1', ocupacao: '' },
         { nome: 'Pessoa 2', ocupacao: '' }
       ],
+
       receitas: [],
       despesas: [],
+      contasCasa: [],
       cofres: [],
       projetos: [],
       cartoes: [],
@@ -32,17 +35,36 @@ const Dados = {
       return {
         ...inicial,
         ...salvo,
+
         pessoas: Array.isArray(salvo.pessoas) && salvo.pessoas.length >= 2
           ? salvo.pessoas
           : inicial.pessoas,
-        receitas: Array.isArray(salvo.receitas) ? salvo.receitas : [],
-        despesas: Array.isArray(salvo.despesas) ? salvo.despesas : [],
-        cofres: Array.isArray(salvo.cofres) ? salvo.cofres : [],
-        projetos: Array.isArray(salvo.projetos) ? salvo.projetos : [],
-        cartoes: Array.isArray(salvo.cartoes) ? salvo.cartoes : [],
-        dividas: Array.isArray(salvo.dividas) ? salvo.dividas : [],
-        filhos: Array.isArray(salvo.filhos) ? salvo.filhos : []
+
+        receitas: Array.isArray(salvo.receitas)
+          ? salvo.receitas : [],
+
+        despesas: Array.isArray(salvo.despesas)
+          ? salvo.despesas : [],
+
+        contasCasa: Array.isArray(salvo.contasCasa)
+          ? salvo.contasCasa : [],
+
+        cofres: Array.isArray(salvo.cofres)
+          ? salvo.cofres : [],
+
+        projetos: Array.isArray(salvo.projetos)
+          ? salvo.projetos : [],
+
+        cartoes: Array.isArray(salvo.cartoes)
+          ? salvo.cartoes : [],
+
+        dividas: Array.isArray(salvo.dividas)
+          ? salvo.dividas : [],
+
+        filhos: Array.isArray(salvo.filhos)
+          ? salvo.filhos : []
       };
+
     } catch (erro) {
       console.error('Erro ao carregar dados:', erro);
       return inicial;
@@ -51,11 +73,18 @@ const Dados = {
 
   salvar(dados) {
     try {
-      localStorage.setItem('financasADois', JSON.stringify(dados));
+      localStorage.setItem(
+        'financasADois',
+        JSON.stringify(dados)
+      );
+
       return true;
+
     } catch (erro) {
       console.error('Erro ao salvar dados:', erro);
+
       alert('Não foi possível salvar os dados neste aparelho.');
+
       return false;
     }
   }

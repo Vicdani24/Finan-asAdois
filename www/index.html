@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090D0B">
   <title>Finanças a Dois</title>
+
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/cadastro.css">
   <link rel="stylesheet" href="css/receitas.css">
   <link rel="stylesheet" href="css/despesas.css">
+  <link rel="stylesheet" href="css/casa.css">
 </head>
 <body>
 
@@ -48,6 +50,7 @@
   </section>
 
   <div id="appPrincipal" hidden>
+
     <header class="topo">
       <div>
         <span class="subtitulo">NOSSA VIDA FINANCEIRA</span>
@@ -58,12 +61,15 @@
     </header>
 
     <main id="telaInicio">
+
       <section class="saldo-card">
         <div class="saldo-topo">
           <span>Saldo disponível do casal</span>
           <span class="status">● FINANÇAS</span>
         </div>
+
         <h2 id="saldoTotal">R$ 0,00</h2>
+
         <div class="saldo-detalhes">
           <div>
             <small>Receitas recebidas no mês</small>
@@ -81,6 +87,7 @@
           <h2>Nosso espaço</h2>
           <span>FINANÇAS COMPARTILHADAS</span>
         </div>
+
         <div class="pessoas">
           <div class="pessoa-card" id="pessoa1">
             <div class="icone-pessoa">👤</div>
@@ -89,6 +96,7 @@
             <p>Controle individual</p>
             <span class="seta">↗</span>
           </div>
+
           <div class="pessoa-card" id="pessoa2">
             <div class="icone-pessoa">👤</div>
             <small>PESSOA 02</small>
@@ -104,22 +112,26 @@
           <h2>Planejamento</h2>
           <span>NOSSOS OBJETIVOS</span>
         </div>
+
         <div class="atalhos">
           <button class="atalho" data-tela="casa">
             <span>🏠</span>
-            <strong>Casa</strong>
-            <small>Despesas da família</small>
+            <strong>Finanças da Casa</strong>
+            <small>Contas compartilhadas</small>
           </button>
+
           <button class="atalho" data-tela="cofres">
             <span>🐷</span>
             <strong>Cofres</strong>
             <small>Nossas economias</small>
           </button>
+
           <button class="atalho" data-tela="projetos">
             <span>🎯</span>
             <strong>Projetos</strong>
             <small>Nossos sonhos</small>
           </button>
+
           <button class="atalho" data-tela="cartoes">
             <span>💳</span>
             <strong>Cartões</strong>
@@ -133,6 +145,7 @@
           <h2>Movimentações</h2>
           <span>ATIVIDADE RECENTE</span>
         </div>
+
         <div id="movimentacoes" class="movimentacoes">
           <div class="vazio">
             <span>📊</span>
@@ -141,9 +154,13 @@
           </div>
         </div>
       </section>
+
     </main>
 
+    <!-- RECEITAS -->
+
     <main id="telaReceitas" class="tela-modulo" hidden>
+
       <div class="modulo-cabecalho">
         <span class="subtitulo">CONTROLE DE ENTRADAS</span>
         <h2>Minhas receitas <span>↗</span></h2>
@@ -153,6 +170,7 @@
       <section class="resumo-receitas">
         <small>TOTAL RECEBIDO NESTE MÊS</small>
         <h2 id="totalRecebidoMes">R$ 0,00</h2>
+
         <div class="resumo-previsto">
           <span>Previsto para receber</span>
           <strong id="totalPrevistoMes">R$ 0,00</strong>
@@ -164,7 +182,9 @@
           <h2>Nova receita</h2>
           <span>ADICIONAR ENTRADA</span>
         </div>
+
         <form id="formReceita">
+
           <label for="receitaPessoa">Quem recebeu?</label>
           <select id="receitaPessoa" required></select>
 
@@ -204,15 +224,21 @@
           <h2>Histórico</h2>
           <span>SUAS ENTRADAS</span>
         </div>
+
         <label for="filtroReceitaPessoa" class="label-filtro">Filtrar por pessoa</label>
         <select id="filtroReceitaPessoa" class="filtro-receitas">
           <option value="todas">As duas pessoas</option>
         </select>
+
         <div id="listaReceitas" class="lista-receitas"></div>
       </section>
+
     </main>
 
+    <!-- DESPESAS INDIVIDUAIS -->
+
     <main id="telaDespesas" class="tela-modulo" hidden>
+
       <div class="modulo-cabecalho">
         <span class="subtitulo">CONTROLE DE SAÍDAS</span>
         <h2>Minhas despesas <span>↘</span></h2>
@@ -224,6 +250,7 @@
           <small>TOTAL PAGO NESTE MÊS</small>
           <h2 id="totalPagoMes">R$ 0,00</h2>
         </div>
+
         <div class="resumo-despesa-pendente">
           <span>Contas pendentes</span>
           <strong id="totalPendenteMes">R$ 0,00</strong>
@@ -237,6 +264,7 @@
         </div>
 
         <form id="formDespesa">
+
           <label for="despesaPessoa">Quem realizou a despesa?</label>
           <select id="despesaPessoa" required></select>
 
@@ -280,30 +308,180 @@
           <h2>Histórico</h2>
           <span>SEUS GASTOS</span>
         </div>
+
         <label for="filtroDespesaPessoa" class="label-filtro">Filtrar por pessoa</label>
         <select id="filtroDespesaPessoa" class="filtro-despesas">
           <option value="todas">As duas pessoas</option>
         </select>
+
         <div id="listaDespesas" class="lista-despesas"></div>
       </section>
+
+    </main>
+
+    <!-- FINANÇAS DA CASA -->
+
+    <main id="telaCasa" class="tela-modulo" hidden>
+
+      <div class="modulo-cabecalho">
+        <span class="subtitulo">NOSSO LAR, NOSSO PLANEJAMENTO</span>
+        <h2>Finanças da <span>Casa.</span></h2>
+        <p>As contas compartilhadas e a responsabilidade de cada um.</p>
+      </div>
+
+      <section class="resumo-casa">
+        <div class="resumo-casa-principal">
+          <small>TOTAL DAS CONTAS NESTE MÊS</small>
+          <h2 id="totalContasCasa">R$ 0,00</h2>
+        </div>
+
+        <div class="resumo-casa-detalhes">
+          <div>
+            <small>Total pago</small>
+            <strong id="totalPagoCasa">R$ 0,00</strong>
+          </div>
+          <div>
+            <small>Total pendente</small>
+            <strong id="totalPendenteCasa">R$ 0,00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="divisao-casa">
+        <div class="titulo-secao">
+          <h2>Responsabilidade de cada um</h2>
+          <span>DIVISÃO PERSONALIZADA</span>
+        </div>
+
+        <div class="divisao-casa-pessoas">
+          <div>
+            <small id="nomeResumoCasa1">Pessoa 1</small>
+            <strong id="totalPessoaCasa1">R$ 0,00</strong>
+          </div>
+          <div>
+            <small id="nomeResumoCasa2">Pessoa 2</small>
+            <strong id="totalPessoaCasa2">R$ 0,00</strong>
+          </div>
+        </div>
+        <p>Valores referentes à parte de cada pessoa nas contas deste mês.</p>
+      </section>
+
+      <section class="formulario-casa">
+        <div class="titulo-secao">
+          <h2>Nova conta da casa</h2>
+          <span>ADICIONAR CONTA</span>
+        </div>
+
+        <form id="formContaCasa">
+
+          <label for="casaDescricao">Nome da conta</label>
+          <input id="casaDescricao" type="text" maxlength="70" placeholder="Ex.: Conta de energia" required>
+
+          <label for="casaCategoria">Categoria</label>
+          <select id="casaCategoria" required>
+            <option value="Aluguel">Aluguel / Financiamento</option>
+            <option value="Mercado">Mercado / Alimentação</option>
+            <option value="Água">Água</option>
+            <option value="Energia">Energia elétrica</option>
+            <option value="Internet">Internet / Telefone</option>
+            <option value="Gás">Gás</option>
+            <option value="Condomínio">Condomínio</option>
+            <option value="Manutenção">Manutenção da casa</option>
+            <option value="Filhos">Despesas dos filhos</option>
+            <option value="Outros">Outros</option>
+          </select>
+
+          <label for="casaValor">Valor total da conta (R$)</label>
+          <input id="casaValor" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <div class="titulo-divisao-casa">
+            <strong>Como será dividido?</strong>
+            <small>A soma das duas partes deve ser igual ao valor total.</small>
+          </div>
+
+          <label id="labelParteCasa1" for="casaParte1">Parte da Pessoa 1 (R$)</label>
+          <input id="casaParte1" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <label id="labelParteCasa2" for="casaParte2">Parte da Pessoa 2 (R$)</label>
+          <input id="casaParte2" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <button type="button" id="dividirIgualmenteCasa" class="botao-dividir-casa">
+            Dividir igualmente
+          </button>
+
+          <label for="casaData">Data de vencimento</label>
+          <input id="casaData" type="date" required>
+
+          <label for="casaPagador">Quem realizou o pagamento?</label>
+          <select id="casaPagador" required>
+            <option value="nenhum">Ainda não foi paga</option>
+            <option value="0">Pessoa 1</option>
+            <option value="1">Pessoa 2</option>
+          </select>
+
+          <label for="casaStatus">Situação da conta</label>
+          <select id="casaStatus" required>
+            <option value="pendente">Pendente</option>
+            <option value="pago">Paga</option>
+          </select>
+
+          <button type="submit" class="botao-salvar-casa">
+            + Salvar conta da casa
+          </button>
+
+        </form>
+      </section>
+
+      <section class="historico-casa">
+        <div class="titulo-secao">
+          <h2>Nossas contas</h2>
+          <span>HISTÓRICO COMPARTILHADO</span>
+        </div>
+
+        <label for="filtroCasaStatus" class="label-filtro">Filtrar contas</label>
+        <select id="filtroCasaStatus" class="filtro-casa">
+          <option value="todas">Todas as contas</option>
+          <option value="pendente">Somente pendentes</option>
+          <option value="pago">Somente pagas</option>
+        </select>
+
+        <div id="listaContasCasa" class="lista-contas-casa"></div>
+      </section>
+
     </main>
 
     <nav class="menu-inferior">
+
       <button class="menu-item ativo" data-tela="inicio">
-        <span>⌂</span><small>Início</small>
+        <span>⌂</span>
+        <small>Início</small>
       </button>
+
       <button class="menu-item" data-tela="receitas">
-        <span>↗</span><small>Receitas</small>
+        <span>↗</span>
+        <small>Receitas</small>
       </button>
+
       <button class="menu-item" data-tela="despesas">
-        <span>↘</span><small>Despesas</small>
+        <span>↘</span>
+        <small>Despesas</small>
       </button>
+
+      <button class="menu-item" data-tela="casa">
+        <span>🏠</span>
+        <small>Casa</small>
+      </button>
+
       <button class="menu-item" data-tela="relatorios">
-        <span>▥</span><small>Relatórios</small>
+        <span>▥</span>
+        <small>Relatórios</small>
       </button>
+
       <button class="menu-item" data-tela="configuracoes">
-        <span>⚙</span><small>Ajustes</small>
+        <span>⚙</span>
+        <small>Ajustes</small>
       </button>
+
     </nav>
   </div>
 
@@ -312,6 +490,7 @@
   <script src="js/dashboard.js"></script>
   <script src="js/receitas.js"></script>
   <script src="js/despesas.js"></script>
+  <script src="js/casa.js"></script>
   <script src="js/app.js"></script>
 
 </body>

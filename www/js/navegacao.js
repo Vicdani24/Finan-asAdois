@@ -2,7 +2,8 @@ function navegar(tela) {
   const telas = {
     inicio: document.getElementById('telaInicio'),
     receitas: document.getElementById('telaReceitas'),
-    despesas: document.getElementById('telaDespesas')
+    despesas: document.getElementById('telaDespesas'),
+    casa: document.getElementById('telaCasa')
   };
 
   if (telas[tela]) {
@@ -19,13 +20,9 @@ function navegar(tela) {
       );
     });
 
-    if (tela === 'receitas') {
-      prepararTelaReceitas();
-    }
-
-    if (tela === 'despesas') {
-      prepararTelaDespesas();
-    }
+    if (tela === 'receitas') prepararTelaReceitas();
+    if (tela === 'despesas') prepararTelaDespesas();
+    if (tela === 'casa') prepararTelaCasa();
 
     window.scrollTo(0, 0);
     return;

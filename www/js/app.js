@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   iniciarNavegacao();
   iniciarReceitas();
   iniciarDespesas();
+  iniciarCasa();
 
   function atualizarOpcoes() {
     usuarioAtual.options[0].textContent =

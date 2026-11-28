@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/receitas.css">
   <link rel="stylesheet" href="css/despesas.css">
   <link rel="stylesheet" href="css/casa.css">
+  <link rel="stylesheet" href="css/cofres.css">
 </head>
 <body>
 
@@ -450,6 +451,144 @@
 
     </main>
 
+    
+    <!-- COFRES INDIVIDUAIS E CONJUNTOS -->
+
+    <main id="telaCofres" class="tela-modulo" hidden>
+
+      <div class="modulo-cabecalho">
+        <span class="subtitulo">NOSSOS OBJETIVOS FINANCEIROS</span>
+        <h2>Meus <span>Cofres.</span></h2>
+        <p>Guardando hoje para realizar nossos sonhos amanhã.</p>
+      </div>
+
+      <section class="resumo-cofres">
+        <small>TOTAL GUARDADO EM TODOS OS COFRES</small>
+        <h2 id="totalGuardadoCofres">R$ 0,00</h2>
+        <div class="resumo-cofres-detalhes">
+          <div>
+            <small>Cofres individuais</small>
+            <strong id="totalIndividualCofres">R$ 0,00</strong>
+          </div>
+          <div>
+            <small>Cofres conjuntos</small>
+            <strong id="totalConjuntoCofres">R$ 0,00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario-cofre">
+        <div class="titulo-secao">
+          <h2>Criar novo cofre</h2>
+          <span>NOVO OBJETIVO</span>
+        </div>
+
+        <form id="formCofre">
+
+          <label for="cofreNome">Nome do cofre</label>
+          <input id="cofreNome" type="text" maxlength="60"
+            placeholder="Ex.: Viagem, carro, reserva..." required>
+
+          <label for="cofreTipo">Tipo de cofre</label>
+          <select id="cofreTipo" required>
+            <option value="individual">Individual</option>
+            <option value="conjunto">Conjunto do casal</option>
+          </select>
+
+          <div id="campoDonoCofre">
+            <label for="cofreDono">Quem será o titular?</label>
+            <select id="cofreDono" required></select>
+          </div>
+
+          <label for="cofreDescricao">Descrição (opcional)</label>
+          <input id="cofreDescricao" type="text" maxlength="120"
+            placeholder="Descreva seu objetivo">
+
+          <label for="cofreMeta">Valor da meta (R$)</label>
+          <input id="cofreMeta" type="number" min="0.01" step="0.01"
+            inputmode="decimal" placeholder="0,00" required>
+
+          <button type="submit" class="botao-salvar-cofre">
+            + Criar cofre
+          </button>
+
+        </form>
+      </section>
+
+      <section class="lista-cofres-secao">
+        <div class="titulo-secao">
+          <h2>Meus objetivos</h2>
+          <span>ACOMPANHAMENTO</span>
+        </div>
+
+        <label for="filtroTipoCofre" class="label-filtro">Filtrar cofres</label>
+        <select id="filtroTipoCofre" class="filtro-cofres">
+          <option value="todos">Todos os cofres</option>
+          <option value="individual">Individuais</option>
+          <option value="conjunto">Conjuntos</option>
+        </select>
+
+        <div id="listaCofres" class="lista-cofres"></div>
+      </section>
+
+      <section id="areaMovimentacaoCofre" class="movimentacao-cofre" hidden>
+        <div class="titulo-secao">
+          <h2 id="tituloMovimentacaoCofre">Movimentar cofre</h2>
+          <span>DEPÓSITOS E RETIRADAS</span>
+        </div>
+
+        <form id="formMovimentacaoCofre">
+
+          <input id="movimentacaoCofreId" type="hidden">
+
+          <label for="movimentacaoTipo">Tipo de movimentação</label>
+          <select id="movimentacaoTipo" required>
+            <option value="deposito">Adicionar dinheiro</option>
+            <option value="retirada">Retirar dinheiro</option>
+          </select>
+
+          <label for="movimentacaoValor">Valor (R$)</label>
+          <input id="movimentacaoValor" type="number" min="0.01"
+            step="0.01" inputmode="decimal" placeholder="0,00" required>
+
+          <label for="movimentacaoPessoa">Quem realizou?</label>
+          <select id="movimentacaoPessoa" required></select>
+
+          <label for="movimentacaoData">Data</label>
+          <input id="movimentacaoData" type="date" required>
+
+          <label for="movimentacaoDescricao">Observação (opcional)</label>
+          <input id="movimentacaoDescricao" type="text" maxlength="100"
+            placeholder="Ex.: Dinheiro guardado este mês">
+
+          <button type="submit" class="botao-movimentar-cofre">
+            Confirmar movimentação
+          </button>
+
+          <button type="button" id="fecharMovimentacaoCofre"
+            class="botao-cancelar-cofre">
+            Fechar
+          </button>
+
+        </form>
+      </section>
+
+      <section class="historico-cofres">
+        <div class="titulo-secao">
+          <h2>Histórico</h2>
+          <span>MOVIMENTAÇÕES</span>
+        </div>
+
+        <div id="listaMovimentacoesCofre" class="lista-movimentacoes-cofre">
+          <div class="vazio">
+            <span>🐷</span>
+            <p>Suas movimentações aparecerão aqui.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
     <nav class="menu-inferior">
 
       <button class="menu-item ativo" data-tela="inicio">
@@ -491,6 +630,7 @@
   <script src="js/receitas.js"></script>
   <script src="js/despesas.js"></script>
   <script src="js/casa.js"></script>
+  <script src="js/cofres.js"></script>
   <script src="js/app.js"></script>
 
 </body>

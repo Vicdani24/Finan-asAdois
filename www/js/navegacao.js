@@ -3,7 +3,8 @@ function navegar(tela) {
     inicio: document.getElementById('telaInicio'),
     receitas: document.getElementById('telaReceitas'),
     despesas: document.getElementById('telaDespesas'),
-    casa: document.getElementById('telaCasa')
+    casa: document.getElementById('telaCasa'),
+    cofres: document.getElementById('telaCofres')
   };
 
   if (telas[tela]) {
@@ -14,15 +15,13 @@ function navegar(tela) {
     telas[tela].hidden = false;
 
     document.querySelectorAll('.menu-item').forEach(item => {
-      item.classList.toggle(
-        'ativo',
-        item.dataset.tela === tela
-      );
+      item.classList.toggle('ativo', item.dataset.tela === tela);
     });
 
     if (tela === 'receitas') prepararTelaReceitas();
     if (tela === 'despesas') prepararTelaDespesas();
     if (tela === 'casa') prepararTelaCasa();
+    if (tela === 'cofres') prepararTelaCofres();
 
     window.scrollTo(0, 0);
     return;
